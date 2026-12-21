@@ -1,12 +1,13 @@
-def matrix_dot_vector(a: list[list[int|float]], b: list[int|float]) -> list[int|float]:
-	n  = len(a)
-	m = len(a[0])
-	k =len(b)
-	if m != k: return -1
+import torch
 
-	res = [0]*n
-	for i in range(0,k):
-		for j in range(0,n):
-			res[j] += b[i] * a[j][i]
-	
-	return res
+def matrix_dot_vector(a, b) -> torch.Tensor:
+    """
+    Compute the product of matrix `a` and vector `b` using PyTorch.
+    Inputs can be Python lists, NumPy arrays, or torch Tensors.
+    Returns a 1-D tensor of length m, or tensor(-1) if dimensions mismatch.
+    """
+    a_t = torch.as_tensor(a, dtype=torch.float)
+    b_t = torch.as_tensor(b, dtype=torch.float)
+    if a_t.ndim != 2 or b_t.ndim != 1 or a_t.shape[1] != b_t.shape[0]:
+        return torch.tensor(-1)
+    return torch.matmul(a_t, b_t)
