@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T11:48:20.513Z",
+  "generated_at": "2026-12-21T11:49:25.321Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -75,9 +75,9 @@
       "url": "https://www.deep-ml.com/problems/83",
       "path": "problems/0083-dot-product-calculator",
       "first_solved_at": "2026-09-16T11:38:09.845Z",
-      "last_pushed_at": "2026-09-16T11:38:09.845Z",
+      "last_pushed_at": "2026-12-21T11:49:27.796Z",
       "language": "python",
-      "lines": 15
+      "lines": 13
     },
     "problem:8": {
       "kind": "problem",
