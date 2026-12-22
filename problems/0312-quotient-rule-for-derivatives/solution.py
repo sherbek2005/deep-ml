@@ -3,11 +3,9 @@ def dvt(coeffs:list,x,h = 1e-5):
     return (function(coeffs,x+h) - function(coeffs,x))/h
 
 def function(coeffs:list,x:int):
-    n = len(coeffs)-1
     res = 0
     for a in coeffs:
-        res += a * pow(x,n)
-        n -= 1
+        res = res  * x + a
     return res
 
 
